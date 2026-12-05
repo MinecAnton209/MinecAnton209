@@ -1,6 +1,6 @@
-# 👋 Hi, I'm MinecAnton209
+# Hi, I'm MinecAnton209 👋
 
-> I'm a developer who loves turning ideas into reality — with a bit of creativity and a lot of coffee ☕.
+I build small tools, games, and the occasional operating system. Mostly for fun, sometimes to learn something, always with too much coffee.
 
 ---
 
@@ -9,61 +9,35 @@
 
 ---
 
-## 🔭 About me
-- 🔸 GitHub: @MinecAnton209  
-- 🔸 Focus: building small tools, game-related projects, and learning full-stack development  
-- 🔸 Current goal: sharpen backend skills and contribute to open-source projects that help learners
+## About me
+- Focus: systems and low-level projects (Zig, x86 assembly), plus backend and game development
+- Goal: get stronger at backend engineering and contribute to open source that helps learners
 
----
+## Currently working on
+- Refactoring [NovumOS](https://github.com/MinecAnton209/NovumOS) to remove duplicated code
+- A personal project for practicing APIs and real-time features
+- Digging into backend topics like scaling and observability
 
-## 🚀 What I’m working on
-- Building a personal project to practice APIs and real-time features.
-- Contributing to open-source projects (bug fixes and documentation).
-- Learning advanced topics in backend engineering (scaling, observability).
+## Tech
+- Languages: Zig, x86 Assembly, TypeScript, JavaScript, C#, Python
+- Backend: Node.js, Express, PostgreSQL, MySQL, Redis, WebSockets
+- Frontend: React
+- DevOps: Docker, GitHub Actions, Git
 
----
+## Featured projects
+- [NovumOS](https://github.com/MinecAnton209/NovumOS): a 32-bit x86 operating system written in Zig and assembly
+- [Durak Online](https://github.com/MinecAnton209/durak-online): an open-source durak card game
 
-## 🛠️ Technologies & Tools
-- Languages: JavaScript, TypeScript, C#
-- Frameworks: Node.js, Express, React (or React Native), C#
-- Databases: PostgreSQL, MySQL
-- DevOps / CI: GitHub Actions, Docker
-- Other tools: Git, Redis, WebSockets, Web APIs
+## GitHub stats
+![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=MinecAnton209&show_icons=true&theme=tokyonight)
+![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MinecAnton209&layout=compact&theme=tokyonight)
 
----
+## Fun facts
+- I like making mini-games and tiny projects I can finish over a weekend.
+- Tea > coffee (but I'll accept both).
 
-## ⭐ Featured projects
-
-- [Durak Online](https://github.com/MinecAnton209/durak-online) — Open-source durak game
-- [NovumOS](https://github.com/MinecAnton209/NovumOS) — Open-source OS written on Zig
----
-
-## 📈 GitHub Stats
-<!-- GitHub readme stats cards — change theme/query if you like -->
-![Anurag's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=MinecAnton209&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MinecAnton209&layout=compact&theme=tokyonight)
-
----
-
-## 🧩 Fun facts
-- I love creating fun projects and creating mini-games.
-- I often learn new things by building tiny projects in a weekend.
-- Coffee > tea (but I’ll accept both).
-
----
-
-## ✉️ Connect with me
-- GitHub: [@MinecAnton209](https://github.com/MinecAnton209) *Wow. You're already here!*
-- Email: minecanton209@gmail.com
+## Connect
+- GitHub: [@MinecAnton209](https://github.com/MinecAnton209)
 - Telegram: [@MinecAnton209](https://t.me/MinecAnton209)
+- Email: minecanton209@gmail.com
 - Discord: @MinecAnton209
----
-
-## 🤝 How you can help / collaborate
-- Star and fork projects you find useful.
-- Open issues or PRs if you see bugs or improvements.
-- Ping me if you’d like to pair on a small feature or learning project.
-
----
-
-_Last updated: 2026-01-03_
