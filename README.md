@@ -13,11 +13,6 @@ I build small tools, games, and the occasional operating system. Mostly for fun,
 - Focus: systems and low-level projects (Zig, x86 assembly), plus backend and game development
 - Goal: get stronger at backend engineering and contribute to open source that helps learners
 
-## Currently working on
-- Refactoring [NovumOS](https://github.com/MinecAnton209/NovumOS) to remove duplicated code
-- A personal project for practicing APIs and real-time features
-- Digging into backend topics like scaling and observability
-
 ## Tech
 - Languages: Zig, x86 Assembly, TypeScript, JavaScript, C#, Python
 - Backend: Node.js, Express, PostgreSQL, MySQL, Redis, WebSockets
